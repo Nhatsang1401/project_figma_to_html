@@ -2,10 +2,123 @@
   box-sizing: border-box;
 }
 
+:root {
+  --font-heading: "Sen", sans-serif;
+  --primary-color: #ffb900;
+  --background: #fffcf4;
+}
+
+/*-----Common Attribute-------*/
+a {
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0 16px;
+  max-width: 118px;
+  line-height: 50px;
+  color: #fff;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background: #171100;
+}
+
 html {
   font-size: 62.5%;
 }
 
 body {
+  font-family: "Poppins", sans-serif;
   font-size: 1.6rem;
+}
+
+.header {
+  background-color: var(--background);
+}
+
+.header .fixed {
+  position: sticky;
+  z-index: 1;
+  top: -28px;
+}
+
+.header .main_content {
+  width: 1170px;
+  max-width: calc(100% - 48px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header .main_content .body {
+  display: flex;
+  align-items: center;
+  padding: 36px 0 8px;
+}
+
+.nav {
+  margin-left: auto;
+}
+
+.nav ul {
+  display: flex;
+  list-style-type: none;
+}
+
+.nav li a {
+  position: relative;
+  color: #5f5b53;
+  font-size: 1.6rem;
+  padding: 8px 21px;
+}
+
+.action {
+  margin-left: 49px;
+}
+
+.btn-sign-up {
+  min-width: 144px;
+}
+
+.btn-sign-up:hover {
+  background-color: var(--primary-color);
+  transition: 0.3s ease-in-out;
+}
+
+.nav li a:hover {
+  color: #171100;
+  text-shadow: 1px 0 0 currentColor;
+}
+
+.nav li a::after {
+  position: absolute;
+  left: 40px;
+  bottom: 6px;
+  display: block;
+  content: "";
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+  background: #171100;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+/* Hover và Active */
+.nav li a:hover::after,
+.nav li a.active::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/*hero section*/
+.hero {
+  background: var(--background);
+  padding: 56px 0 65px;
+}
+
+.hero .body {
+  display: flex;
 }
