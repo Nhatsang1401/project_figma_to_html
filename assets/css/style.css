@@ -13,6 +13,19 @@ a {
   text-decoration: none;
 }
 
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .btn {
   display: inline-block;
   padding: 0 16px;
@@ -348,8 +361,52 @@ body {
   padding: 16px 22px 22px;
 }
 
-.course_item .info .head {
+.course_item .info .head,
+.popular .course-item .rating {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.info .title a {
+  color: #171100;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.67;
+}
+
+.popular .rating .value {
+  margin-left: 6px;
+  color: #fea31b;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.info .desc {
+  margin-top: 6px;
+  color: #5f5b53;
+  font-size: 1.4rem;
+  line-height: 1.86;
+}
+
+.info .foot {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.info .price {
+  color: #171100;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.67;
+}
+
+.btn-book {
+  border: none;
+}
+
+.btn-book:hover {
+  background-color: var(--primary-color);
+  transition: 0.3s ease-in-out;
 }
