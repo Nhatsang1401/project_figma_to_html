@@ -270,3 +270,86 @@ body {
   font-weight: 700;
   line-height: 1.23;
 }
+
+.popular {
+  padding: 65px 0;
+  margin-top: 135px;
+}
+
+.popular_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popular_info {
+  width: 458px;
+}
+
+.heading_second {
+  color: #171100;
+  font-family: var(--font-heading);
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.27;
+  letter-spacing: -0.76px;
+  margin-bottom: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 18px;
+}
+
+.controls .btn-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--primary-color);
+  background: transparent;
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+.controls .btn-control:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.btn-control:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.course_list {
+  margin-top: 55px;
+  display: flex;
+  gap: 30px;
+}
+
+.course_item {
+  width: 370px;
+  border-radius: 12px;
+  border: 1px solid #e2dfda;
+  background: #fff;
+}
+
+.course_item .thumb {
+  border-radius: 12px 12px 0px 0px;
+  height: 278px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.course_item .info {
+  padding: 16px 22px 22px;
+}
+
+.course_item .info .head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
