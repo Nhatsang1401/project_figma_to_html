@@ -16,41 +16,30 @@ const observer = new IntersectionObserver(
 
 reveals.forEach((item) => observer.observe(item));
 
-// //Hieu ung dem
-// const counters = document.querySelectorAll(".counter");
+//cap nhat dot
+const dots = document.querySelectorAll(".dot");
 
-// function animateCounter(counter) {
-//   const target = Number(counter.dataset.target);
-//   const suffix = counter.dataset.suffix || "";
-//   const duration = 1500;
-//   const startTime = performance.now();
+function showSlide(index) {
+  slider.style.transform = `translateX(-${index * 100}%)`;
 
-//   function update(currentTime) {
-//     const progress = Math.min((currentTime - startTime) / duration, 1);
-//     const value = Math.floor(progress * target);
+  dots.forEach((dot) => dot.classList.remove("active"));
 
-//     counter.textContent = value + suffix;
+  dots[index].classList.add("active");
+}
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => {
+    current = index;
 
-//     if (progress < 1) {
-//       requestAnimationFrame(update);
-//     }
-//   }
+    showSlide(current);
+  });
+});
 
-//   requestAnimationFrame(update);
-// }
+let timer = setInterval(nextSlide, 4000);
 
-// const observer = new IntersectionObserver(
-//   (entries) => {
-//     entries.forEach((entry) => {
-//       if (entry.isIntersecting) {
-//         animateCounter(entry.target);
-//         observer.unobserve(entry.target);
-//       }
-//     });
-//   },
-//   {
-//     threshold: 0.5,
-//   },
-// );
+slider.addEventListener("mouseenter", () => {
+  clearInterval(timer);
+});
 
-// counters.forEach((counter) => observer.observe(counter));
+slider.addEventListener("mouseleave", () => {
+  timer = setInterval(nextSlide, 4000);
+});
